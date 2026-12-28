@@ -5,12 +5,34 @@
   "total_trades": 5201,
   "open_trades": [
     {
+      "id": 5330,
+      "symbol": "ALGO/USDT",
+      "side": "SHORT",
+      "score": 16,
+      "entry_price": 0.1043,
+      "current_price": 0.1041,
+      "sl_price": 0.1068,
+      "tp_price": 0.1013,
+      "tp2_price": 0.09929,
+      "tp1_hit": false,
+      "rsi": 44.7,
+      "notional": 630.7,
+      "leverage": 20.0,
+      "margin_usd": 31.53,
+      "risk_usd": 15.12,
+      "pnl_pct": 0.19,
+      "pnl": 1.21,
+      "open_time": "2026-12-28T04:53:33.545919+00:00",
+      "pyramid_count": 1,
+      "sl_pct_orig": 2.388
+    },
+    {
       "id": 5312,
       "symbol": "PEPE/USDT",
       "side": "SHORT",
       "score": 16,
       "entry_price": 3.8e-06,
-      "current_price": 3.75e-06,
+      "current_price": 3.77e-06,
       "sl_price": 3.8039e-06,
       "tp_price": 3.733e-06,
       "tp2_price": 3.6857e-06,
@@ -20,8 +42,8 @@
       "leverage": 20.0,
       "margin_usd": 31.66,
       "risk_usd": 9.84,
-      "pnl_pct": 1.42,
-      "pnl": 8.97,
+      "pnl_pct": 0.89,
+      "pnl": 5.64,
       "open_time": "2026-12-27T09:56:24.057224+00:00",
       "pyramid_count": 1,
       "sl_pct_orig": 1.554
@@ -32,7 +54,7 @@
       "side": "SHORT",
       "score": 14,
       "entry_price": 0.04834,
-      "current_price": 0.04742,
+      "current_price": 0.04746,
       "sl_price": 0.0493,
       "tp_price": 0.047188,
       "tp2_price": 0.04642,
@@ -42,8 +64,8 @@
       "leverage": 20.0,
       "margin_usd": 31.6,
       "risk_usd": 12.55,
-      "pnl_pct": 1.9,
-      "pnl": 12.03,
+      "pnl_pct": 1.82,
+      "pnl": 11.51,
       "open_time": "2026-12-28T01:08:39.252376+00:00",
       "pyramid_count": 1,
       "sl_pct_orig": 1.986
@@ -115228,8 +115250,98 @@
     3154.7,
     3153.48
   ],
-  "signals": [],
+  "signals": [
+    {
+      "symbol": "ALGO/USDT",
+      "side": "SHORT",
+      "score": 16,
+      "price": 0.1043,
+      "signal_price": 0.1043,
+      "atr": 0.0010090561876414516,
+      "sl": 0.1068,
+      "tp1": 0.1013,
+      "tp2": 0.09929,
+      "sl_pct": 2.388,
+      "rsi": 44.7,
+      "in_kz": false,
+      "regime": "TRENDING",
+      "score_trend": 9,
+      "score_smc": 0,
+      "score_osc": 0,
+      "score_liq": 6,
+      "score_fund": 1,
+      "funding_rate": -0.0006,
+      "bull_sweep": false,
+      "bear_sweep": true,
+      "ts": "2026-12-28T04:53:13.288067+00:00",
+      "execution_allowed": true,
+      "execution_block_reason": "",
+      "ai_filter_bypassed": true,
+      "bypass_reason": "credit_exhausted",
+      "claude_approved": true,
+      "claude_reason": "bypass:credit_exhausted",
+      "db_available": true,
+      "haiku_filtered": false,
+      "tf": "30M"
+    }
+  ],
   "scan_results": [
+    {
+      "symbol": "DOGE/USDT",
+      "market_type": "FUTURES",
+      "status": "SL_REJECT",
+      "side": "SHORT",
+      "score_long": 10,
+      "score_short": 21,
+      "best_score": 21,
+      "score_pct": 46.7,
+      "price": 0.04748,
+      "rsi": 29.1,
+      "htf_bull": false,
+      "in_kz": false,
+      "score_trend": 9,
+      "score_smc": 0,
+      "score_osc": 4,
+      "score_liq": 8,
+      "score_fund": 2,
+      "in_discount": true,
+      "trail_bull": false,
+      "bull_sweep": true,
+      "bear_sweep": true,
+      "funding_rate": 0.01,
+      "regime": "TRENDING",
+      "ts": "2026-12-28T04:52:56.529865+00:00",
+      "reject_reason": "SL กว้างเกิน ATR — 5.4× > 3× ATR",
+      "claude_reason": "SL กว้างเกิน ATR — 5.4× > 3× ATR"
+    },
+    {
+      "symbol": "SUI/USDT",
+      "market_type": "FUTURES",
+      "status": "SL_REJECT",
+      "side": "SHORT",
+      "score_long": 8,
+      "score_short": 21,
+      "best_score": 21,
+      "score_pct": 46.7,
+      "price": 0.5574,
+      "rsi": 33.0,
+      "htf_bull": false,
+      "in_kz": false,
+      "score_trend": 9,
+      "score_smc": 0,
+      "score_osc": 4,
+      "score_liq": 8,
+      "score_fund": 2,
+      "in_discount": true,
+      "trail_bull": false,
+      "bull_sweep": false,
+      "bear_sweep": true,
+      "funding_rate": 0.01,
+      "regime": "TRENDING",
+      "ts": "2026-12-28T04:53:02.064631+00:00",
+      "reject_reason": "SL กว้างเกิน 4.3% > 4% — swing level ไกลเกิน entry",
+      "claude_reason": "SL กว้างเกิน 4.3% > 4% — swing level ไกลเกิน entry"
+    },
     {
       "symbol": "APT/USDT",
       "market_type": "FUTURES",
@@ -115239,7 +115351,7 @@
       "score_short": 21,
       "best_score": 21,
       "score_pct": 46.7,
-      "price": 0.3314,
+      "price": 0.3313,
       "rsi": 28.2,
       "htf_bull": false,
       "in_kz": false,
@@ -115254,7 +115366,7 @@
       "bear_sweep": true,
       "funding_rate": 0.01,
       "regime": "TRENDING",
-      "ts": "2026-12-28T04:38:31.976944+00:00",
+      "ts": "2026-12-28T04:53:19.710190+00:00",
       "reject_reason": "SL กว้างเกิน 4.8% > 4% — swing level ไกลเกิน entry",
       "claude_reason": "SL กว้างเกิน 4.8% > 4% — swing level ไกลเกิน entry"
     },
@@ -115267,7 +115379,7 @@
       "score_short": 20,
       "best_score": 20,
       "score_pct": 44.4,
-      "price": 48341.7,
+      "price": 48338.1,
       "rsi": 23.5,
       "htf_bull": false,
       "in_kz": false,
@@ -115280,9 +115392,9 @@
       "trail_bull": false,
       "bull_sweep": true,
       "bear_sweep": true,
-      "funding_rate": 0.0083,
+      "funding_rate": 0.0081,
       "regime": "TRENDING",
-      "ts": "2026-12-28T04:38:03.766562+00:00",
+      "ts": "2026-12-28T04:52:50.494095+00:00",
       "reject_reason": "SL กว้างเกิน 4.1% > 4% — swing level ไกลเกิน entry",
       "claude_reason": "SL กว้างเกิน 4.1% > 4% — swing level ไกลเกิน entry"
     },
@@ -115295,7 +115407,7 @@
       "score_short": 20,
       "best_score": 20,
       "score_pct": 44.4,
-      "price": 458.93,
+      "price": 458.76,
       "rsi": 25.3,
       "htf_bull": false,
       "in_kz": false,
@@ -115310,7 +115422,7 @@
       "bear_sweep": true,
       "funding_rate": -0.005,
       "regime": "TRENDING",
-      "ts": "2026-12-28T04:38:05.605163+00:00",
+      "ts": "2026-12-28T04:52:52.332258+00:00",
       "reject_reason": "SL กว้างเกิน ATR — 6.4× > 3× ATR",
       "claude_reason": "SL กว้างเกิน ATR — 6.4× > 3× ATR"
     },
@@ -115323,7 +115435,7 @@
       "score_short": 20,
       "best_score": 20,
       "score_pct": 44.4,
-      "price": 0.7789,
+      "price": 0.7795,
       "rsi": 28.0,
       "htf_bull": false,
       "in_kz": false,
@@ -115336,11 +115448,11 @@
       "trail_bull": false,
       "bull_sweep": true,
       "bear_sweep": true,
-      "funding_rate": 0.0022,
+      "funding_rate": 0.0028,
       "regime": "TRENDING",
-      "ts": "2026-12-28T04:38:06.578065+00:00",
-      "reject_reason": "SL กว้างเกิน ATR — 6.3× > 3× ATR",
-      "claude_reason": "SL กว้างเกิน ATR — 6.3× > 3× ATR"
+      "ts": "2026-12-28T04:52:53.556732+00:00",
+      "reject_reason": "SL กว้างเกิน ATR — 6.2× > 3× ATR",
+      "claude_reason": "SL กว้างเกิน ATR — 6.2× > 3× ATR"
     },
     {
       "symbol": "SOL/USDT",
@@ -115351,7 +115463,7 @@
       "score_short": 20,
       "best_score": 20,
       "score_pct": 44.4,
-      "price": 59.08,
+      "price": 59.13,
       "rsi": 34.0,
       "htf_bull": false,
       "in_kz": false,
@@ -115364,37 +115476,9 @@
       "trail_bull": false,
       "bull_sweep": true,
       "bear_sweep": true,
-      "funding_rate": -0.0011,
+      "funding_rate": -0.0008,
       "regime": "TRENDING",
-      "ts": "2026-12-28T04:38:07.511533+00:00",
-      "reject_reason": "SL กว้างเกิน ATR — 5.6× > 3× ATR",
-      "claude_reason": "SL กว้างเกิน ATR — 5.6× > 3× ATR"
-    },
-    {
-      "symbol": "DOGE/USDT",
-      "market_type": "FUTURES",
-      "status": "SL_REJECT",
-      "side": "SHORT",
-      "score_long": 11,
-      "score_short": 20,
-      "best_score": 20,
-      "score_pct": 44.4,
-      "price": 0.04745,
-      "rsi": 29.1,
-      "htf_bull": false,
-      "in_kz": false,
-      "score_trend": 9,
-      "score_smc": 0,
-      "score_osc": 4,
-      "score_liq": 8,
-      "score_fund": 1,
-      "in_discount": true,
-      "trail_bull": false,
-      "bull_sweep": true,
-      "bear_sweep": true,
-      "funding_rate": 0.0091,
-      "regime": "TRENDING",
-      "ts": "2026-12-28T04:38:09.449115+00:00",
+      "ts": "2026-12-28T04:52:54.664216+00:00",
       "reject_reason": "SL กว้างเกิน ATR — 5.5× > 3× ATR",
       "claude_reason": "SL กว้างเกิน ATR — 5.5× > 3× ATR"
     },
@@ -115407,7 +115491,7 @@
       "score_short": 20,
       "best_score": 20,
       "score_pct": 44.4,
-      "price": 0.1231,
+      "price": 0.1232,
       "rsi": 34.9,
       "htf_bull": false,
       "in_kz": false,
@@ -115420,11 +115504,11 @@
       "trail_bull": false,
       "bull_sweep": false,
       "bear_sweep": true,
-      "funding_rate": 0.0054,
+      "funding_rate": 0.0057,
       "regime": "TRENDING",
-      "ts": "2026-12-28T04:38:10.363141+00:00",
-      "reject_reason": "SL กว้างเกิน ATR — 4.9× > 3× ATR",
-      "claude_reason": "SL กว้างเกิน ATR — 4.9× > 3× ATR"
+      "ts": "2026-12-28T04:52:57.462483+00:00",
+      "reject_reason": "SL กว้างเกิน ATR — 4.8× > 3× ATR",
+      "claude_reason": "SL กว้างเกิน ATR — 4.8× > 3× ATR"
     },
     {
       "symbol": "BCH/USDT",
@@ -115435,7 +115519,7 @@
       "score_short": 20,
       "best_score": 20,
       "score_pct": 44.4,
-      "price": 182.33,
+      "price": 182.56,
       "rsi": 29.1,
       "htf_bull": false,
       "in_kz": false,
@@ -115448,11 +115532,11 @@
       "trail_bull": false,
       "bull_sweep": false,
       "bear_sweep": true,
-      "funding_rate": -0.005,
+      "funding_rate": -0.0035,
       "regime": "TRENDING",
-      "ts": "2026-12-28T04:38:11.311006+00:00",
-      "reject_reason": "SL กว้างเกิน 4.4% > 4% — swing level ไกลเกิน entry",
-      "claude_reason": "SL กว้างเกิน 4.4% > 4% — swing level ไกลเกิน entry"
+      "ts": "2026-12-28T04:52:58.408712+00:00",
+      "reject_reason": "SL กว้างเกิน 4.3% > 4% — swing level ไกลเกิน entry",
+      "claude_reason": "SL กว้างเกิน 4.3% > 4% — swing level ไกลเกิน entry"
     },
     {
       "symbol": "LINK/USDT",
@@ -115463,7 +115547,7 @@
       "score_short": 20,
       "best_score": 20,
       "score_pct": 44.4,
-      "price": 7.599,
+      "price": 7.596,
       "rsi": 28.3,
       "htf_bull": false,
       "in_kz": false,
@@ -115476,9 +115560,9 @@
       "trail_bull": false,
       "bull_sweep": true,
       "bear_sweep": true,
-      "funding_rate": 0.0064,
+      "funding_rate": 0.0065,
       "regime": "TRENDING",
-      "ts": "2026-12-28T04:38:13.152441+00:00",
+      "ts": "2026-12-28T04:53:00.232641+00:00",
       "reject_reason": "SL กว้างเกิน 4.8% > 4% — swing level ไกลเกิน entry",
       "claude_reason": "SL กว้างเกิน 4.8% > 4% — swing level ไกลเกิน entry"
     },
@@ -115491,7 +115575,7 @@
       "score_short": 20,
       "best_score": 20,
       "score_pct": 44.4,
-      "price": 5.614,
+      "price": 5.612,
       "rsi": 28.8,
       "htf_bull": false,
       "in_kz": false,
@@ -115504,50 +115588,22 @@
       "trail_bull": false,
       "bull_sweep": true,
       "bear_sweep": true,
-      "funding_rate": 0.0005,
+      "funding_rate": 0.0002,
       "regime": "TRENDING",
-      "ts": "2026-12-28T04:38:14.051039+00:00",
-      "reject_reason": "SL กว้างเกิน 4.0% > 4% — swing level ไกลเกิน entry",
-      "claude_reason": "SL กว้างเกิน 4.0% > 4% — swing level ไกลเกิน entry"
-    },
-    {
-      "symbol": "SUI/USDT",
-      "market_type": "FUTURES",
-      "status": "SL_REJECT",
-      "side": "SHORT",
-      "score_long": 9,
-      "score_short": 20,
-      "best_score": 20,
-      "score_pct": 44.4,
-      "price": 0.5571,
-      "rsi": 33.0,
-      "htf_bull": false,
-      "in_kz": false,
-      "score_trend": 9,
-      "score_smc": 0,
-      "score_osc": 4,
-      "score_liq": 8,
-      "score_fund": 1,
-      "in_discount": true,
-      "trail_bull": false,
-      "bull_sweep": false,
-      "bear_sweep": true,
-      "funding_rate": 0.0099,
-      "regime": "TRENDING",
-      "ts": "2026-12-28T04:38:14.984611+00:00",
-      "reject_reason": "SL กว้างเกิน 4.4% > 4% — swing level ไกลเกิน entry",
-      "claude_reason": "SL กว้างเกิน 4.4% > 4% — swing level ไกลเกิน entry"
+      "ts": "2026-12-28T04:53:01.141408+00:00",
+      "reject_reason": "SL กว้างเกิน 4.1% > 4% — swing level ไกลเกิน entry",
+      "claude_reason": "SL กว้างเกิน 4.1% > 4% — swing level ไกลเกิน entry"
     },
     {
       "symbol": "DOT/USDT",
       "market_type": "FUTURES",
       "status": "SL_REJECT",
       "side": "SHORT",
-      "score_long": 9,
+      "score_long": 7,
       "score_short": 20,
       "best_score": 20,
       "score_pct": 44.4,
-      "price": 0.5253,
+      "price": 0.5251,
       "rsi": 34.9,
       "htf_bull": false,
       "in_kz": false,
@@ -115560,22 +115616,22 @@
       "trail_bull": false,
       "bull_sweep": false,
       "bear_sweep": true,
-      "funding_rate": -0.0173,
+      "funding_rate": -0.0181,
       "regime": "TRENDING",
-      "ts": "2026-12-28T04:38:15.946670+00:00",
-      "reject_reason": "SL กว้างเกิน 4.0% > 4% — swing level ไกลเกิน entry",
-      "claude_reason": "SL กว้างเกิน 4.0% > 4% — swing level ไกลเกิน entry"
+      "ts": "2026-12-28T04:53:02.972435+00:00",
+      "reject_reason": "SL กว้างเกิน 4.1% > 4% — swing level ไกลเกิน entry",
+      "claude_reason": "SL กว้างเกิน 4.1% > 4% — swing level ไกลเกิน entry"
     },
     {
       "symbol": "ICP/USDT",
       "market_type": "FUTURES",
       "status": "SL_REJECT",
       "side": "SHORT",
-      "score_long": 9,
+      "score_long": 7,
       "score_short": 20,
       "best_score": 20,
       "score_pct": 44.4,
-      "price": 1.391,
+      "price": 1.387,
       "rsi": 30.5,
       "htf_bull": false,
       "in_kz": false,
@@ -115588,11 +115644,11 @@
       "trail_bull": false,
       "bull_sweep": false,
       "bear_sweep": true,
-      "funding_rate": -0.0072,
+      "funding_rate": -0.0059,
       "regime": "TRENDING",
-      "ts": "2026-12-28T04:38:23.501432+00:00",
-      "reject_reason": "SL กว้างเกิน 4.2% > 4% — swing level ไกลเกิน entry",
-      "claude_reason": "SL กว้างเกิน 4.2% > 4% — swing level ไกลเกิน entry"
+      "ts": "2026-12-28T04:53:10.435682+00:00",
+      "reject_reason": "SL กว้างเกิน 4.5% > 4% — swing level ไกลเกิน entry",
+      "claude_reason": "SL กว้างเกิน 4.5% > 4% — swing level ไกลเกิน entry"
     },
     {
       "symbol": "POL/USDT",
@@ -115603,7 +115659,7 @@
       "score_short": 20,
       "best_score": 20,
       "score_pct": 44.4,
-      "price": 0.05568,
+      "price": 0.05575,
       "rsi": 37.8,
       "htf_bull": false,
       "in_kz": false,
@@ -115616,22 +115672,22 @@
       "trail_bull": false,
       "bull_sweep": false,
       "bear_sweep": true,
-      "funding_rate": -0.0232,
+      "funding_rate": -0.0228,
       "regime": "TRENDING",
-      "ts": "2026-12-28T04:38:27.235729+00:00",
-      "reject_reason": "SL กว้างเกิน ATR — 4.0× > 3× ATR",
-      "claude_reason": "SL กว้างเกิน ATR — 4.0× > 3× ATR"
+      "ts": "2026-12-28T04:53:14.893293+00:00",
+      "reject_reason": "SL กว้างเกิน ATR — 3.8× > 3× ATR",
+      "claude_reason": "SL กว้างเกิน ATR — 3.8× > 3× ATR"
     },
     {
       "symbol": "ENA/USDT",
       "market_type": "FUTURES",
       "status": "SL_REJECT",
       "side": "SHORT",
-      "score_long": 13,
+      "score_long": 11,
       "score_short": 20,
       "best_score": 20,
       "score_pct": 44.4,
-      "price": 0.1241,
+      "price": 0.1238,
       "rsi": 29.1,
       "htf_bull": false,
       "in_kz": false,
@@ -115644,22 +115700,22 @@
       "trail_bull": false,
       "bull_sweep": true,
       "bear_sweep": true,
-      "funding_rate": 0.0045,
+      "funding_rate": 0.0058,
       "regime": "TRENDING",
-      "ts": "2026-12-28T04:38:30.086040+00:00",
-      "reject_reason": "SL กว้างเกิน 7.5% > 4% — swing level ไกลเกิน entry",
-      "claude_reason": "SL กว้างเกิน 7.5% > 4% — swing level ไกลเกิน entry"
+      "ts": "2026-12-28T04:53:17.804105+00:00",
+      "reject_reason": "SL กว้างเกิน 7.9% > 4% — swing level ไกลเกิน entry",
+      "claude_reason": "SL กว้างเกิน 7.9% > 4% — swing level ไกลเกิน entry"
     },
     {
       "symbol": "FIL/USDT",
       "market_type": "FUTURES",
       "status": "SL_REJECT",
       "side": "SHORT",
-      "score_long": 7,
+      "score_long": 9,
       "score_short": 20,
       "best_score": 20,
       "score_pct": 44.4,
-      "price": 0.4245,
+      "price": 0.425,
       "rsi": 33.3,
       "htf_bull": false,
       "in_kz": false,
@@ -115672,11 +115728,11 @@
       "trail_bull": false,
       "bull_sweep": false,
       "bear_sweep": true,
-      "funding_rate": 0.0082,
+      "funding_rate": 0.0093,
       "regime": "TRENDING",
-      "ts": "2026-12-28T04:38:31.032019+00:00",
-      "reject_reason": "SL กว้างเกิน 5.1% > 4% — swing level ไกลเกิน entry",
-      "claude_reason": "SL กว้างเกิน 5.1% > 4% — swing level ไกลเกิน entry"
+      "ts": "2026-12-28T04:53:18.796135+00:00",
+      "reject_reason": "SL กว้างเกิน 5.0% > 4% — swing level ไกลเกิน entry",
+      "claude_reason": "SL กว้างเกิน 5.0% > 4% — swing level ไกลเกิน entry"
     },
     {
       "symbol": "RAVE/USDT",
@@ -115687,7 +115743,7 @@
       "score_short": 20,
       "best_score": 20,
       "score_pct": 44.4,
-      "price": 0.05473,
+      "price": 0.05482,
       "rsi": 30.7,
       "htf_bull": false,
       "in_kz": false,
@@ -115702,9 +115758,9 @@
       "bear_sweep": true,
       "funding_rate": 0.005,
       "regime": "TRENDING",
-      "ts": "2026-12-28T04:38:36.722277+00:00",
-      "reject_reason": "SL กว้างเกิน 7.7% > 4% — swing level ไกลเกิน entry",
-      "claude_reason": "SL กว้างเกิน 7.7% > 4% — swing level ไกลเกิน entry"
+      "ts": "2026-12-28T04:53:24.403680+00:00",
+      "reject_reason": "SL กว้างเกิน 7.5% > 4% — swing level ไกลเกิน entry",
+      "claude_reason": "SL กว้างเกิน 7.5% > 4% — swing level ไกลเกิน entry"
     },
     {
       "symbol": "HBAR/USDT",
@@ -115715,7 +115771,7 @@
       "score_short": 19,
       "best_score": 19,
       "score_pct": 42.2,
-      "price": 0.04575,
+      "price": 0.04577,
       "rsi": 32.2,
       "htf_bull": false,
       "in_kz": false,
@@ -115728,9 +115784,9 @@
       "trail_bull": false,
       "bull_sweep": true,
       "bear_sweep": true,
-      "funding_rate": -0.0201,
+      "funding_rate": -0.0197,
       "regime": "TRENDING",
-      "ts": "2026-12-28T04:38:17.817862+00:00",
+      "ts": "2026-12-28T04:53:04.915233+00:00",
       "reject_reason": "SL กว้างเกิน 4.5% > 4% — swing level ไกลเกิน entry",
       "claude_reason": "SL กว้างเกิน 4.5% > 4% — swing level ไกลเกิน entry"
     },
@@ -115758,7 +115814,7 @@
       "bear_sweep": true,
       "funding_rate": 0.0007,
       "regime": "TRENDING",
-      "ts": "2026-12-28T04:38:18.817103+00:00",
+      "ts": "2026-12-28T04:53:05.860303+00:00",
       "reject_reason": "SL กว้างเกิน 4.2% > 4% — swing level ไกลเกิน entry",
       "claude_reason": "SL กว้างเกิน 4.2% > 4% — swing level ไกลเกิน entry"
     },
@@ -115784,21 +115840,21 @@
       "trail_bull": false,
       "bull_sweep": false,
       "bear_sweep": true,
-      "funding_rate": -0.2306,
+      "funding_rate": -0.2308,
       "regime": "TRENDING",
-      "ts": "2026-12-28T04:38:32.994778+00:00",
-      "claude_reason": "Funding -0.2306% < -0.05% — SHORT over-crowded"
+      "ts": "2026-12-28T04:53:20.698227+00:00",
+      "claude_reason": "Funding -0.2308% < -0.05% — SHORT over-crowded"
     },
     {
       "symbol": "TRUMP/USDT",
       "market_type": "FUTURES",
       "status": "SL_REJECT",
       "side": "SHORT",
-      "score_long": 9,
+      "score_long": 7,
       "score_short": 19,
       "best_score": 19,
       "score_pct": 42.2,
-      "price": 0.7295,
+      "price": 0.7277,
       "rsi": 35.7,
       "htf_bull": false,
       "in_kz": false,
@@ -115811,11 +115867,11 @@
       "trail_bull": false,
       "bull_sweep": false,
       "bear_sweep": true,
-      "funding_rate": -0.0207,
+      "funding_rate": -0.0203,
       "regime": "TRENDING",
-      "ts": "2026-12-28T04:38:33.928481+00:00",
-      "reject_reason": "SL กว้างเกิน ATR — 4.1× > 3× ATR",
-      "claude_reason": "SL กว้างเกิน ATR — 4.1× > 3× ATR"
+      "ts": "2026-12-28T04:53:21.645774+00:00",
+      "reject_reason": "SL กว้างเกิน ATR — 4.4× > 3× ATR",
+      "claude_reason": "SL กว้างเกิน ATR — 4.4× > 3× ATR"
     },
     {
       "symbol": "ONDO/USDT",
@@ -115826,7 +115882,7 @@
       "score_short": 19,
       "best_score": 19,
       "score_pct": 42.2,
-      "price": 0.1497,
+      "price": 0.1494,
       "rsi": 35.9,
       "htf_bull": false,
       "in_kz": false,
@@ -115839,11 +115895,11 @@
       "trail_bull": false,
       "bull_sweep": true,
       "bear_sweep": true,
-      "funding_rate": -0.0135,
+      "funding_rate": -0.0106,
       "regime": "TRENDING",
-      "ts": "2026-12-28T04:38:34.905147+00:00",
-      "reject_reason": "SL กว้างเกิน 4.5% > 4% — swing level ไกลเกิน entry",
-      "claude_reason": "SL กว้างเกิน 4.5% > 4% — swing level ไกลเกิน entry"
+      "ts": "2026-12-28T04:53:22.562232+00:00",
+      "reject_reason": "SL กว้างเกิน 4.8% > 4% — swing level ไกลเกิน entry",
+      "claude_reason": "SL กว้างเกิน 4.8% > 4% — swing level ไกลเกิน entry"
     },
     {
       "symbol": "TRX/USDT",
@@ -115867,39 +115923,11 @@
       "trail_bull": false,
       "bull_sweep": false,
       "bear_sweep": false,
-      "funding_rate": -0.0058,
+      "funding_rate": -0.0064,
       "regime": "TRENDING",
-      "ts": "2026-12-28T04:38:08.436884+00:00",
-      "reject_reason": "SL กว้างเกิน ATR — 3.5× > 3× ATR",
-      "claude_reason": "SL กว้างเกิน ATR — 3.5× > 3× ATR"
-    },
-    {
-      "symbol": "PEPE/USDT",
-      "market_type": "FUTURES",
-      "status": "SL_REJECT",
-      "side": "SHORT",
-      "score_long": 12,
-      "score_short": 18,
-      "best_score": 18,
-      "score_pct": 40.0,
-      "price": 3.7543e-06,
-      "rsi": 42.3,
-      "htf_bull": false,
-      "in_kz": false,
-      "score_trend": 9,
-      "score_smc": 0,
-      "score_osc": 1,
-      "score_liq": 8,
-      "score_fund": 1,
-      "in_discount": true,
-      "trail_bull": false,
-      "bull_sweep": true,
-      "bear_sweep": true,
-      "funding_rate": -0.0121,
-      "regime": "TRENDING",
-      "ts": "2026-12-28T04:38:21.600912+00:00",
-      "reject_reason": "SL กว้างเกิน ATR — 4.3× > 3× ATR",
-      "claude_reason": "SL กว้างเกิน ATR — 4.3× > 3× ATR"
+      "ts": "2026-12-28T04:52:55.599485+00:00",
+      "reject_reason": "SL กว้างเกิน ATR — 3.4× > 3× ATR",
+      "claude_reason": "SL กว้างเกิน ATR — 3.4× > 3× ATR"
     },
     {
       "symbol": "ETH/USDT",
@@ -115910,7 +115938,7 @@
       "score_short": 17,
       "best_score": 17,
       "score_pct": 37.8,
-      "price": 1557.12,
+      "price": 1556.24,
       "rsi": 30.6,
       "htf_bull": false,
       "in_kz": false,
@@ -115923,18 +115951,18 @@
       "trail_bull": false,
       "bull_sweep": true,
       "bear_sweep": true,
-      "funding_rate": 0.0066,
+      "funding_rate": 0.0071,
       "regime": "RANGING",
-      "ts": "2026-12-28T04:38:04.679487+00:00",
-      "reject_reason": "SL กว้างเกิน ATR — 5.5× > 3× ATR",
-      "claude_reason": "SL กว้างเกิน ATR — 5.5× > 3× ATR"
+      "ts": "2026-12-28T04:52:51.414349+00:00",
+      "reject_reason": "SL กว้างเกิน ATR — 5.6× > 3× ATR",
+      "claude_reason": "SL กว้างเกิน ATR — 5.6× > 3× ATR"
     },
     {
       "symbol": "NEAR/USDT",
       "market_type": "FUTURES",
       "status": "SL_REJECT",
       "side": "SHORT",
-      "score_long": 10,
+      "score_long": 12,
       "score_short": 17,
       "best_score": 17,
       "score_pct": 37.8,
@@ -115951,9 +115979,9 @@
       "trail_bull": false,
       "bull_sweep": true,
       "bear_sweep": true,
-      "funding_rate": -0.0139,
+      "funding_rate": -0.0143,
       "regime": "RANGING",
-      "ts": "2026-12-28T04:38:20.667780+00:00",
+      "ts": "2026-12-28T04:53:07.690257+00:00",
       "reject_reason": "SL กว้างเกิน 4.5% > 4% — swing level ไกลเกิน entry",
       "claude_reason": "SL กว้างเกิน 4.5% > 4% — swing level ไกลเกิน entry"
     },
@@ -115966,7 +115994,7 @@
       "score_short": 17,
       "best_score": 17,
       "score_pct": 37.8,
-      "price": 93.93,
+      "price": 93.89,
       "rsi": 40.2,
       "htf_bull": false,
       "in_kz": false,
@@ -115979,11 +116007,11 @@
       "trail_bull": false,
       "bull_sweep": true,
       "bear_sweep": true,
-      "funding_rate": -0.0159,
+      "funding_rate": -0.0156,
       "regime": "RANGING",
-      "ts": "2026-12-28T04:38:22.562929+00:00",
-      "reject_reason": "SL กว้างเกิน ATR — 4.1× > 3× ATR",
-      "claude_reason": "SL กว้างเกิน ATR — 4.1× > 3× ATR"
+      "ts": "2026-12-28T04:53:09.526503+00:00",
+      "reject_reason": "SL กว้างเกิน ATR — 4.2× > 3× ATR",
+      "claude_reason": "SL กว้างเกิน ATR — 4.2× > 3× ATR"
     },
     {
       "symbol": "ETC/USDT",
@@ -115994,7 +116022,7 @@
       "score_short": 17,
       "best_score": 17,
       "score_pct": 37.8,
-      "price": 4.756,
+      "price": 4.758,
       "rsi": 32.3,
       "htf_bull": false,
       "in_kz": false,
@@ -116007,9 +116035,9 @@
       "trail_bull": false,
       "bull_sweep": true,
       "bear_sweep": false,
-      "funding_rate": 0.0077,
+      "funding_rate": 0.0059,
       "regime": "TRENDING",
-      "ts": "2026-12-28T04:38:24.435402+00:00",
+      "ts": "2026-12-28T04:53:11.413394+00:00",
       "reject_reason": "SL กว้างเกิน 4.5% > 4% — swing level ไกลเกิน entry",
       "claude_reason": "SL กว้างเกิน 4.5% > 4% — swing level ไกลเกิน entry"
     },
@@ -116022,7 +116050,7 @@
       "score_short": 17,
       "best_score": 17,
       "score_pct": 37.8,
-      "price": 0.991,
+      "price": 0.99,
       "rsi": 31.6,
       "htf_bull": false,
       "in_kz": false,
@@ -116035,22 +116063,22 @@
       "trail_bull": false,
       "bull_sweep": true,
       "bear_sweep": false,
-      "funding_rate": -0.0033,
+      "funding_rate": -0.0045,
       "regime": "TRENDING",
-      "ts": "2026-12-28T04:38:25.366516+00:00",
-      "reject_reason": "SL กว้างเกิน 4.6% > 4% — swing level ไกลเกิน entry",
-      "claude_reason": "SL กว้างเกิน 4.6% > 4% — swing level ไกลเกิน entry"
+      "ts": "2026-12-28T04:53:12.366983+00:00",
+      "reject_reason": "SL กว้างเกิน 4.7% > 4% — swing level ไกลเกิน entry",
+      "claude_reason": "SL กว้างเกิน 4.7% > 4% — swing level ไกลเกิน entry"
     },
     {
       "symbol": "ATOM/USDT",
       "market_type": "FUTURES",
       "status": "SL_REJECT",
       "side": "SHORT",
-      "score_long": 10,
+      "score_long": 8,
       "score_short": 17,
       "best_score": 17,
       "score_pct": 37.8,
-      "price": 0.9106,
+      "price": 0.9092,
       "rsi": 29.7,
       "htf_bull": false,
       "in_kz": false,
@@ -116063,11 +116091,11 @@
       "trail_bull": false,
       "bull_sweep": false,
       "bear_sweep": false,
-      "funding_rate": -0.0271,
+      "funding_rate": -0.0276,
       "regime": "TRENDING",
-      "ts": "2026-12-28T04:38:28.166599+00:00",
-      "reject_reason": "SL กว้างเกิน ATR — 5.4× > 3× ATR",
-      "claude_reason": "SL กว้างเกิน ATR — 5.4× > 3× ATR"
+      "ts": "2026-12-28T04:53:15.878644+00:00",
+      "reject_reason": "SL กว้างเกิน ATR — 5.6× > 3× ATR",
+      "claude_reason": "SL กว้างเกิน ATR — 5.6× > 3× ATR"
     },
     {
       "symbol": "WLD/USDT",
@@ -116078,7 +116106,7 @@
       "score_short": 17,
       "best_score": 17,
       "score_pct": 37.8,
-      "price": 0.2448,
+      "price": 0.2445,
       "rsi": 34.6,
       "htf_bull": false,
       "in_kz": false,
@@ -116091,11 +116119,11 @@
       "trail_bull": false,
       "bull_sweep": true,
       "bear_sweep": false,
-      "funding_rate": -0.0017,
+      "funding_rate": -0.0005,
       "regime": "TRENDING",
-      "ts": "2026-12-28T04:38:29.139492+00:00",
-      "reject_reason": "SL กว้างเกิน 5.8% > 4% — swing level ไกลเกิน entry",
-      "claude_reason": "SL กว้างเกิน 5.8% > 4% — swing level ไกลเกิน entry"
+      "ts": "2026-12-28T04:53:16.784095+00:00",
+      "reject_reason": "SL กว้างเกิน 5.9% > 4% — swing level ไกลเกิน entry",
+      "claude_reason": "SL กว้างเกิน 5.9% > 4% — swing level ไกลเกิน entry"
     },
     {
       "symbol": "LTC/USDT",
@@ -116106,7 +116134,7 @@
       "score_short": 16,
       "best_score": 16,
       "score_pct": 35.6,
-      "price": 41.65,
+      "price": 41.63,
       "rsi": 34.5,
       "htf_bull": false,
       "in_kz": false,
@@ -116119,11 +116147,11 @@
       "trail_bull": false,
       "bull_sweep": false,
       "bear_sweep": false,
-      "funding_rate": 0.002,
+      "funding_rate": 0.0023,
       "regime": "TRENDING",
-      "ts": "2026-12-28T04:38:12.239539+00:00",
-      "reject_reason": "SL กว้างเกิน ATR — 4.7× > 3× ATR",
-      "claude_reason": "SL กว้างเกิน ATR — 4.7× > 3× ATR"
+      "ts": "2026-12-28T04:52:59.313412+00:00",
+      "reject_reason": "SL กว้างเกิน ATR — 4.8× > 3× ATR",
+      "claude_reason": "SL กว้างเกิน ATR — 4.8× > 3× ATR"
     },
     {
       "symbol": "SHIB/USDT",
@@ -116134,7 +116162,7 @@
       "score_short": 16,
       "best_score": 16,
       "score_pct": 35.6,
-      "price": 3.089e-06,
+      "price": 3.092e-06,
       "rsi": 27.0,
       "htf_bull": false,
       "in_kz": false,
@@ -116147,22 +116175,50 @@
       "trail_bull": false,
       "bull_sweep": false,
       "bear_sweep": false,
-      "funding_rate": -0.0344,
+      "funding_rate": -0.032,
       "regime": "TRENDING",
-      "ts": "2026-12-28T04:38:16.869187+00:00",
-      "reject_reason": "SL กว้างเกิน 5.3% > 4% — swing level ไกลเกิน entry",
-      "claude_reason": "SL กว้างเกิน 5.3% > 4% — swing level ไกลเกิน entry"
+      "ts": "2026-12-28T04:53:03.929923+00:00",
+      "reject_reason": "SL กว้างเกิน 5.2% > 4% — swing level ไกลเกิน entry",
+      "claude_reason": "SL กว้างเกิน 5.2% > 4% — swing level ไกลเกิน entry"
+    },
+    {
+      "symbol": "PEPE/USDT",
+      "market_type": "FUTURES",
+      "status": "SL_REJECT",
+      "side": "SHORT",
+      "score_long": 12,
+      "score_short": 16,
+      "best_score": 16,
+      "score_pct": 35.6,
+      "price": 3.7694e-06,
+      "rsi": 42.3,
+      "htf_bull": false,
+      "in_kz": false,
+      "score_trend": 9,
+      "score_smc": 0,
+      "score_osc": 1,
+      "score_liq": 6,
+      "score_fund": 1,
+      "in_discount": true,
+      "trail_bull": false,
+      "bull_sweep": true,
+      "bear_sweep": true,
+      "funding_rate": -0.0115,
+      "regime": "TRENDING",
+      "ts": "2026-12-28T04:53:08.586994+00:00",
+      "reject_reason": "SL กว้างเกิน ATR — 3.8× > 3× ATR",
+      "claude_reason": "SL กว้างเกิน ATR — 3.8× > 3× ATR"
     },
     {
       "symbol": "ALGO/USDT",
       "market_type": "FUTURES",
-      "status": "SL_REJECT",
+      "status": "SIGNAL",
       "side": "SHORT",
       "score_long": 10,
       "score_short": 16,
       "best_score": 16,
       "score_pct": 35.6,
-      "price": 0.1035,
+      "price": 0.1043,
       "rsi": 44.7,
       "htf_bull": false,
       "in_kz": false,
@@ -116175,11 +116231,13 @@
       "trail_bull": false,
       "bull_sweep": false,
       "bear_sweep": true,
-      "funding_rate": -0.0002,
+      "funding_rate": -0.0006,
       "regime": "TRENDING",
-      "ts": "2026-12-28T04:38:26.323708+00:00",
-      "reject_reason": "SL กว้างเกิน ATR — 3.2× > 3× ATR",
-      "claude_reason": "SL กว้างเกิน ATR — 3.2× > 3× ATR"
+      "ts": "2026-12-28T04:53:13.288067+00:00",
+      "entry_price": 0.1043,
+      "sl_price": 0.1068,
+      "tp_price": 0.1013,
+      "tp2_price": 0.09929
     },
     {
       "symbol": "HYPE/USDT",
@@ -116190,7 +116248,7 @@
       "score_short": 16,
       "best_score": 16,
       "score_pct": 35.6,
-      "price": 68.68,
+      "price": 68.72,
       "rsi": 37.7,
       "htf_bull": false,
       "in_kz": false,
@@ -116203,38 +116261,38 @@
       "trail_bull": false,
       "bull_sweep": true,
       "bear_sweep": true,
-      "funding_rate": 0.0001,
+      "funding_rate": 0.0003,
       "regime": "RANGING",
-      "ts": "2026-12-28T04:38:35.817896+00:00",
-      "reject_reason": "SL กว้างเกิน ATR — 4.3× > 3× ATR",
-      "claude_reason": "SL กว้างเกิน ATR — 4.3× > 3× ATR"
+      "ts": "2026-12-28T04:53:23.486064+00:00",
+      "reject_reason": "SL กว้างเกิน ATR — 4.2× > 3× ATR",
+      "claude_reason": "SL กว้างเกิน ATR — 4.2× > 3× ATR"
     },
     {
       "symbol": "RIVER/USDT",
       "market_type": "FUTURES",
       "status": "REJECTED",
       "side": "LONG",
-      "score_long": 14,
+      "score_long": 16,
       "score_short": 12,
-      "best_score": 14,
-      "score_pct": 31.1,
-      "price": 1.3156,
+      "best_score": 16,
+      "score_pct": 35.6,
+      "price": 1.3289,
       "rsi": 44.8,
       "htf_bull": true,
       "in_kz": false,
       "score_trend": 6,
       "score_smc": 2,
       "score_osc": 1,
-      "score_liq": 6,
+      "score_liq": 8,
       "score_fund": 2,
       "in_discount": true,
       "trail_bull": false,
       "bull_sweep": true,
       "bear_sweep": true,
-      "funding_rate": 0.0071,
+      "funding_rate": 0.0083,
       "regime": "RANGING",
-      "ts": "2026-12-28T04:38:37.816779+00:00",
-      "claude_reason": "RANGING regime — skip Claude (low WR regime)"
+      "ts": "2026-12-28T04:53:25.295471+00:00",
+      "claude_reason": "score16 overextension outside TRENDING (WR 36% in backtest)"
     },
     {
       "symbol": "UNI/USDT",
@@ -116245,7 +116303,7 @@
       "score_short": 9,
       "best_score": 13,
       "score_pct": 28.9,
-      "price": 4.534,
+      "price": 4.527,
       "rsi": 46.4,
       "htf_bull": false,
       "in_kz": false,
@@ -116258,9 +116316,9 @@
       "trail_bull": false,
       "bull_sweep": true,
       "bear_sweep": true,
-      "funding_rate": -0.0086,
+      "funding_rate": -0.0083,
       "regime": "RANGING",
-      "ts": "2026-12-28T04:38:19.745904+00:00",
+      "ts": "2026-12-28T04:53:06.777135+00:00",
       "claude_reason": "RANGING regime — skip Claude (low WR regime)"
     },
     {
@@ -116280,1207 +116338,1207 @@
       "in_kz": false,
       "in_discount": false,
       "trail_bull": false,
-      "ts": "2026-12-28T04:38:15.515647+00:00"
+      "ts": "2026-12-28T04:53:02.588193+00:00"
     }
   ],
   "live_prices": {
     "BTC/USDT": {
-      "price": 48310.2,
-      "change": -1.81,
+      "price": 48339.0,
+      "change": -1.69,
       "high": 50440.0,
       "low": 48220.0,
-      "vol": 568878934542.1,
-      "volBase": 11775545.01
+      "vol": 568827561693.33,
+      "volBase": 11767466.47
     },
     "ETH/USDT": {
-      "price": 1555.99,
-      "change": -1.31,
+      "price": 1556.2,
+      "change": -1.27,
       "high": 1618.23,
       "low": 1551.5,
-      "vol": 51394750694.18,
-      "volBase": 33030257.71
+      "vol": 51478465925.74,
+      "volBase": 33079595.12
     },
     "BNB/USDT": {
-      "price": 458.61,
-      "change": -1.76,
+      "price": 458.65,
+      "change": -1.8,
       "high": 472.79,
       "low": 457.69,
-      "vol": 1982284857.36,
-      "volBase": 4322376.0
+      "vol": 1985727926.9,
+      "volBase": 4329506.0
     },
     "XRP/USDT": {
-      "price": 0.7783,
-      "change": -2.98,
+      "price": 0.779,
+      "change": -2.81,
       "high": 0.8104,
       "low": 0.7768,
-      "vol": 1367648.05,
-      "volBase": 1757224.78
+      "vol": 1367900.79,
+      "volBase": 1755970.21
     },
     "SOL/USDT": {
-      "price": 59.04,
-      "change": -1.3,
+      "price": 59.1,
+      "change": -1.27,
       "high": 61.32,
       "low": 58.84,
-      "vol": 474621463.63,
-      "volBase": 8038981.43
+      "vol": 475545546.65,
+      "volBase": 8046455.95
     },
     "TRX/USDT": {
-      "price": 0.28571,
-      "change": -0.24,
+      "price": 0.2858,
+      "change": -0.2,
       "high": 0.28762,
       "low": 0.28538,
-      "vol": 2833.14,
-      "volBase": 9916.15
+      "vol": 2840.69,
+      "volBase": 9939.43
     },
     "DOGE/USDT": {
-      "price": 0.04742,
-      "change": -2.0,
+      "price": 0.04746,
+      "change": -1.88,
       "high": 0.04927,
       "low": 0.04726,
-      "vol": 118135.46,
-      "volBase": 2491258.17
+      "vol": 118149.56,
+      "volBase": 2489455.45
     },
     "ADA/USDT": {
-      "price": 0.1228,
+      "price": 0.123,
       "change": -2.54,
       "high": 0.1281,
       "low": 0.1222,
-      "vol": 236794.93,
-      "volBase": 1928297.5
+      "vol": 238308.08,
+      "volBase": 1937464.1
     },
     "BCH/USDT": {
-      "price": 182.24,
-      "change": -1.99,
+      "price": 182.51,
+      "change": -1.63,
       "high": 190.51,
       "low": 181.45,
-      "vol": 175327126.53,
-      "volBase": 962067.2
+      "vol": 176994493.05,
+      "volBase": 969779.7
     },
     "LTC/USDT": {
-      "price": 41.58,
-      "change": -0.34,
+      "price": 41.59,
+      "change": -0.17,
       "high": 42.94,
       "low": 41.34,
-      "vol": 23152035.06,
-      "volBase": 556807.0
+      "vol": 23059916.54,
+      "volBase": 554458.2
     },
     "LINK/USDT": {
-      "price": 7.59,
-      "change": -2.28,
+      "price": 7.592,
+      "change": -2.24,
       "high": 7.955,
       "low": 7.566,
-      "vol": 16726731.95,
-      "volBase": 2203785.5
+      "vol": 16799209.39,
+      "volBase": 2212751.5
     },
     "AVAX/USDT": {
-      "price": 5.607,
-      "change": -1.7,
+      "price": 5.605,
+      "change": -1.72,
       "high": 5.837,
       "low": 5.59,
-      "vol": 10311714.27,
-      "volBase": 1839078.7
+      "vol": 10337216.86,
+      "volBase": 1844284.9
     },
     "SUI/USDT": {
-      "price": 0.5567,
-      "change": -1.24,
+      "price": 0.5572,
+      "change": -1.29,
       "high": 0.5812,
       "low": 0.5537,
-      "vol": 25594528.56,
-      "volBase": 45975442.0
+      "vol": 25684251.57,
+      "volBase": 46095211.0
     },
     "DOT/USDT": {
-      "price": 0.5249,
-      "change": -2.0,
+      "price": 0.5248,
+      "change": -2.13,
       "high": 0.5469,
       "low": 0.5223,
-      "vol": 6059204.15,
-      "volBase": 11543540.0
+      "vol": 6170079.37,
+      "volBase": 11757011.0
     },
     "SHIB/USDT": {
       "price": 3.09e-06,
-      "change": -1.47,
+      "change": -1.53,
       "high": 3.25e-06,
       "low": 3.08e-06,
-      "vol": 7.2,
-      "volBase": 2331377.6
+      "vol": 7.21,
+      "volBase": 2331717.2
     },
     "HBAR/USDT": {
-      "price": 0.04567,
-      "change": -0.63,
+      "price": 0.04574,
+      "change": -0.54,
       "high": 0.04781,
       "low": 0.04543,
-      "vol": 44779.85,
-      "volBase": 980509.1
+      "vol": 44974.17,
+      "volBase": 983256.9
     },
     "XLM/USDT": {
-      "price": 0.11131,
-      "change": -3.01,
+      "price": 0.11128,
+      "change": -3.04,
       "high": 0.1166,
       "low": 0.11117,
-      "vol": 47065.98,
-      "volBase": 422836.9
+      "vol": 47073.2,
+      "volBase": 423015.8
     },
     "UNI/USDT": {
-      "price": 4.532,
-      "change": 1.39,
+      "price": 4.525,
+      "change": 1.12,
       "high": 4.735,
-      "low": 4.462,
-      "vol": 64538725.5,
-      "volBase": 14240672.0
+      "low": 4.475,
+      "vol": 64321499.4,
+      "volBase": 14214696.0
     },
     "NEAR/USDT": {
       "price": 2.161,
       "change": -2.92,
       "high": 2.26,
-      "low": 2.158,
-      "vol": 5154803.15,
-      "volBase": 2385378.6
+      "low": 2.144,
+      "vol": 5255848.06,
+      "volBase": 2432137.0
     },
     "PEPE/USDT": {
-      "price": 3.75e-06,
-      "change": -0.04,
+      "price": 3.77e-06,
+      "change": 0.43,
       "high": 3.87e-06,
       "low": 3.69e-06,
-      "vol": 6.71,
-      "volBase": 1788771.3
+      "vol": 6.77,
+      "volBase": 1797844.5
     },
     "AAVE/USDT": {
-      "price": 93.78,
-      "change": -0.56,
+      "price": 93.88,
+      "change": -0.45,
       "high": 96.69,
       "low": 93.29,
-      "vol": 127864284.73,
-      "volBase": 1363449.4
+      "vol": 127813198.25,
+      "volBase": 1361452.9
     },
     "ICP/USDT": {
       "price": 1.388,
-      "change": -1.77,
+      "change": -1.7,
       "high": 1.449,
       "low": 1.38,
-      "vol": 431108654.04,
-      "volBase": 310597013.0
+      "vol": 430406556.45,
+      "volBase": 310091179.0
     },
     "ETC/USDT": {
-      "price": 4.753,
+      "price": 4.755,
       "change": -1.98,
       "high": 4.968,
       "low": 4.743,
-      "vol": 252642.01,
-      "volBase": 53154.22
+      "vol": 254050.66,
+      "volBase": 53428.11
     },
     "RENDER/USDT": {
-      "price": 0.989,
-      "change": -1.98,
+      "price": 0.988,
+      "change": -2.08,
       "high": 1.035,
       "low": 0.986,
-      "vol": 712556.7,
-      "volBase": 720482.0
+      "vol": 715142.06,
+      "volBase": 723828.0
     },
     "ALGO/USDT": {
-      "price": 0.10345,
-      "change": -2.89,
+      "price": 0.1041,
+      "change": -2.2,
       "high": 0.1114,
       "low": 0.10134,
-      "vol": 846426.35,
-      "volBase": 8181985.0
+      "vol": 861233.56,
+      "volBase": 8273137.0
     },
     "POL/USDT": {
-      "price": 0.05558,
-      "change": -0.73,
+      "price": 0.05568,
+      "change": -0.38,
       "high": 0.0571,
       "low": 0.05515,
-      "vol": 192821.53,
-      "volBase": 3469261.0
+      "vol": 194329.94,
+      "volBase": 3490121.0
     },
     "ATOM/USDT": {
-      "price": 0.9089,
-      "change": -2.5,
+      "price": 0.9078,
+      "change": -2.52,
       "high": 0.9436,
       "low": 0.9053,
-      "vol": 1693225.26,
-      "volBase": 1862939.0
+      "vol": 1692000.31,
+      "volBase": 1863847.0
     },
     "WLD/USDT": {
-      "price": 0.2447,
-      "change": -3.01,
+      "price": 0.2443,
+      "change": -3.13,
       "high": 0.2588,
       "low": 0.2432,
-      "vol": 44921796.47,
-      "volBase": 183579062.0
+      "vol": 45002917.09,
+      "volBase": 184211695.0
     },
     "ENA/USDT": {
-      "price": 0.12413,
-      "change": -2.92,
+      "price": 0.12373,
+      "change": -3.35,
       "high": 0.13346,
       "low": 0.12336,
-      "vol": 3242662.89,
-      "volBase": 26123120.0
+      "vol": 3239605.89,
+      "volBase": 26182865.0
     },
     "FIL/USDT": {
-      "price": 0.4238,
-      "change": -2.66,
+      "price": 0.4244,
+      "change": -2.37,
       "high": 0.4467,
       "low": 0.4224,
-      "vol": 207069171.61,
-      "volBase": 488601160.0
+      "vol": 207960311.48,
+      "volBase": 490010159.0
     },
     "APT/USDT": {
-      "price": 0.3312,
-      "change": -2.33,
+      "price": 0.3311,
+      "change": -2.56,
       "high": 0.3482,
       "low": 0.3296,
-      "vol": 3348811.22,
-      "volBase": 10111145.0
+      "vol": 3358476.43,
+      "volBase": 10143390.0
     },
     "CRO/USDT": {
-      "price": 0.03189,
-      "change": -1.85,
+      "price": 0.03185,
+      "change": -2.03,
       "high": 0.0332,
       "low": 0.03178,
-      "vol": 146783.93,
-      "volBase": 4602820.0
+      "vol": 146653.83,
+      "volBase": 4604516.0
     },
     "TRUMP/USDT": {
-      "price": 0.7282,
-      "change": -2.63,
+      "price": 0.7268,
+      "change": -2.81,
       "high": 0.7629,
       "low": 0.7186,
-      "vol": 283449849.63,
-      "volBase": 389247253.0
+      "vol": 283197258.05,
+      "volBase": 389649502.0
     },
     "ONDO/USDT": {
-      "price": 0.1496,
-      "change": -2.09,
+      "price": 0.1492,
+      "change": -2.36,
       "high": 0.1562,
-      "low": 0.1491,
-      "vol": 1371494.2,
-      "volBase": 9167742.0
+      "low": 0.149,
+      "vol": 1381135.9,
+      "volBase": 9256943.0
     },
     "HYPE/USDT": {
-      "price": 68.643,
-      "change": -0.94,
+      "price": 68.716,
+      "change": -0.73,
       "high": 70.657,
       "low": 68.525,
-      "vol": 1055478998.98,
-      "volBase": 15376353.0
+      "vol": 1065125280.25,
+      "volBase": 15500397.0
     },
     "RAVE/USDT": {
-      "price": 0.05473,
-      "change": -4.28,
+      "price": 0.05482,
+      "change": -4.23,
       "high": 0.05959,
       "low": 0.05437,
-      "vol": 227594.59,
-      "volBase": 4158497.86
+      "vol": 226745.14,
+      "volBase": 4136175.42
     },
     "RIVER/USDT": {
-      "price": 1.3151,
-      "change": 6.91,
+      "price": 1.327,
+      "change": 7.47,
       "high": 1.4462,
       "low": 1.2186,
-      "vol": 721241430.56,
-      "volBase": 548430865.0
+      "vol": 723986460.74,
+      "volBase": 545581357.0
     }
   },
   "market_tickers": [
     {
       "sym": "PI",
-      "price": 0.05484,
-      "change": -2.85,
-      "vol": 3199371.25
+      "price": 0.05489,
+      "change": -2.88,
+      "vol": 3215014.77
     },
     {
       "sym": "UNI",
-      "price": 4.532,
-      "change": 1.39,
-      "vol": 64538725.5
+      "price": 4.525,
+      "change": 1.12,
+      "vol": 64321499.4
     },
     {
       "sym": "APE",
-      "price": 0.0472,
-      "change": -2.36,
-      "vol": 7956162.89
+      "price": 0.04728,
+      "change": -2.19,
+      "vol": 7983270.41
     },
     {
       "sym": "MSTR",
-      "price": 63.32,
-      "change": -3.73,
-      "vol": 15277418.39
+      "price": 63.3,
+      "change": -3.65,
+      "vol": 15476672.76
     },
     {
       "sym": "RAY",
-      "price": 1.2921,
-      "change": -2.57,
-      "vol": 1888324.04
+      "price": 1.2922,
+      "change": -2.42,
+      "vol": 1898006.62
     },
     {
       "sym": "APT",
-      "price": 0.3312,
-      "change": -2.33,
-      "vol": 3348811.22
+      "price": 0.3311,
+      "change": -2.56,
+      "vol": 3358476.43
     },
     {
       "sym": "SNX",
-      "price": 0.1137,
-      "change": -1.81,
-      "vol": 1149774.99
+      "price": 0.1134,
+      "change": -1.9,
+      "vol": 1148980.48
     },
     {
       "sym": "W",
-      "price": 0.00599,
-      "change": -4.39,
-      "vol": 1096283.75
+      "price": 0.005998,
+      "change": -3.89,
+      "vol": 1096498.72
     },
     {
       "sym": "LIT",
-      "price": 2.5604,
-      "change": -2.29,
-      "vol": 16525436.1
+      "price": 2.5488,
+      "change": -2.75,
+      "vol": 16648353.79
     },
     {
       "sym": "LPT",
-      "price": 0.6718,
-      "change": -3.63,
-      "vol": 24936260.7
+      "price": 0.6654,
+      "change": -4.23,
+      "vol": 24736844.53
     },
     {
       "sym": "MRVL",
-      "price": 156.1,
-      "change": -2.02,
-      "vol": 1193894.95
+      "price": 156.33,
+      "change": -1.88,
+      "vol": 1206329.82
     },
     {
       "sym": "ZHONGJI",
-      "price": 54.76,
-      "change": 0.74,
-      "vol": 16543599.46
+      "price": 54.85,
+      "change": 0.9,
+      "vol": 16608725.9
     },
     {
       "sym": "SKHYNIX",
-      "price": 855.1,
-      "change": -1.8,
-      "vol": 46856726.58
+      "price": 855.0,
+      "change": -1.81,
+      "vol": 48071514.02
     },
     {
       "sym": "BTW",
-      "price": 0.5385,
-      "change": -25.67,
-      "vol": 57347941.45
+      "price": 0.5358,
+      "change": -25.34,
+      "vol": 57379695.89
     },
     {
       "sym": "ETH",
-      "price": 1555.99,
-      "change": -1.31,
-      "vol": 51394750694.18
+      "price": 1556.2,
+      "change": -1.27,
+      "vol": 51478465925.74
     },
     {
       "sym": "VANA",
-      "price": 0.6171,
+      "price": 0.6166,
       "change": -0.76,
-      "vol": 2110189.49
+      "vol": 2122517.25
     },
     {
       "sym": "NVD",
-      "price": 4.7841,
-      "change": 4.27,
-      "vol": 1891767.09
+      "price": 4.7635,
+      "change": 3.88,
+      "vol": 1884150.03
     },
     {
       "sym": "SUI",
-      "price": 0.5567,
-      "change": -1.24,
-      "vol": 25594528.56
+      "price": 0.5572,
+      "change": -1.29,
+      "vol": 25684251.57
     },
     {
       "sym": "QUANT",
-      "price": 115.2,
+      "price": 115.1,
       "change": -2.21,
-      "vol": 43958707.2
+      "vol": 43996054.2
     },
     {
       "sym": "BCH",
-      "price": 182.24,
-      "change": -1.99,
-      "vol": 175327126.53
+      "price": 182.51,
+      "change": -1.63,
+      "vol": 176994493.05
     },
     {
       "sym": "XPT",
-      "price": 1388.4,
-      "change": -0.4,
-      "vol": 2840476189.2
+      "price": 1390.1,
+      "change": -0.27,
+      "vol": 2862011555.3
     },
     {
       "sym": "QQQ",
-      "price": 676.14,
-      "change": -0.4,
-      "vol": 12449914.57
+      "price": 676.58,
+      "change": -0.31,
+      "vol": 12601708.45
     },
     {
       "sym": "METIS",
-      "price": 1.646,
-      "change": -4.8,
-      "vol": 6760365.61
+      "price": 1.649,
+      "change": -4.68,
+      "vol": 6777576.34
     },
     {
       "sym": "GRAM",
-      "price": 0.7038,
-      "change": -2.03,
-      "vol": 2368448.87
+      "price": 0.7059,
+      "change": -1.64,
+      "vol": 2372433.19
     },
     {
       "sym": "TRUMP",
-      "price": 0.7282,
-      "change": -2.63,
-      "vol": 283449849.63
+      "price": 0.7268,
+      "change": -2.81,
+      "vol": 283197258.05
     },
     {
       "sym": "ME",
-      "price": 0.02834,
-      "change": -6.03,
-      "vol": 2639222.47
+      "price": 0.02831,
+      "change": -6.29,
+      "vol": 2618831.13
     },
     {
       "sym": "AVGO",
-      "price": 394.16,
-      "change": -0.99,
-      "vol": 1258667.19
+      "price": 394.6,
+      "change": -0.89,
+      "vol": 1252393.32
     },
     {
       "sym": "BICO",
-      "price": 0.00706,
-      "change": -1.19,
-      "vol": 1311525.24
+      "price": 0.007057,
+      "change": -1.25,
+      "vol": 1314794.27
     },
     {
       "sym": "META",
-      "price": 732.52,
-      "change": 0.3,
-      "vol": 1083067.45
+      "price": 732.3,
+      "change": 0.28,
+      "vol": 1082742.16
     },
     {
       "sym": "SOL",
-      "price": 59.04,
-      "change": -1.3,
-      "vol": 474621463.63
+      "price": 59.1,
+      "change": -1.27,
+      "vol": 475545546.65
     },
     {
       "sym": "RIVER",
-      "price": 1.3151,
-      "change": 6.91,
-      "vol": 721241430.56
+      "price": 1.327,
+      "change": 7.47,
+      "vol": 723986460.74
     },
     {
       "sym": "WLD",
-      "price": 0.2447,
-      "change": -3.01,
-      "vol": 44921796.47
+      "price": 0.2443,
+      "change": -3.13,
+      "vol": 45002917.09
     },
     {
       "sym": "KSM",
-      "price": 1.974,
+      "price": 1.973,
       "change": -3.19,
-      "vol": 7724303.45
+      "vol": 7713918.99
     },
     {
       "sym": "SNXX",
-      "price": 14.194,
-      "change": -4.83,
-      "vol": 7021671.02
+      "price": 14.244,
+      "change": -4.46,
+      "vol": 7141076.99
     },
     {
       "sym": "UMA",
-      "price": 0.2051,
-      "change": -4.16,
-      "vol": 7904246.97
+      "price": 0.2049,
+      "change": -4.07,
+      "vol": 7886087.73
     },
     {
       "sym": "MAGIC",
-      "price": 0.07322,
-      "change": -7.62,
-      "vol": 1610751.26
+      "price": 0.0735,
+      "change": -6.8,
+      "vol": 1620920.78
     },
     {
       "sym": "ORDI",
-      "price": 2.166,
-      "change": -1.55,
-      "vol": 16184384.49
+      "price": 2.167,
+      "change": -1.59,
+      "vol": 16203137.91
     },
     {
       "sym": "VIRTUAL",
       "price": 0.3128,
-      "change": -1.85,
-      "vol": 1406810.18
+      "change": -1.76,
+      "vol": 1390294.03
     },
     {
       "sym": "ONDO",
-      "price": 0.1496,
-      "change": -2.09,
-      "vol": 1371494.2
+      "price": 0.1492,
+      "change": -2.36,
+      "vol": 1381135.9
     },
     {
       "sym": "SOXS",
-      "price": 39.27,
-      "change": 4.19,
-      "vol": 26472036.59
+      "price": 39.07,
+      "change": 3.61,
+      "vol": 26694389.96
     },
     {
       "sym": "LTC",
-      "price": 41.58,
-      "change": -0.34,
-      "vol": 23152035.06
+      "price": 41.59,
+      "change": -0.17,
+      "vol": 23059916.54
     },
     {
       "sym": "ASTER",
       "price": 0.3935,
-      "change": -0.56,
-      "vol": 1837733.54
+      "change": -0.48,
+      "vol": 1846011.99
     },
     {
       "sym": "EWY",
-      "price": 124.35,
-      "change": -1.38,
-      "vol": 2997722.86
+      "price": 124.5,
+      "change": -1.28,
+      "vol": 3062162.16
     },
     {
       "sym": "BNB",
-      "price": 458.61,
-      "change": -1.76,
-      "vol": 1982284857.36
+      "price": 458.65,
+      "change": -1.8,
+      "vol": 1985727926.9
     },
     {
       "sym": "SAHARA",
-      "price": 0.004469,
-      "change": 6.66,
-      "vol": 2163015.19
+      "price": 0.004424,
+      "change": 6.83,
+      "vol": 2127730.21
     },
     {
       "sym": "AAPL",
-      "price": 346.4,
-      "change": 0.46,
-      "vol": 1616586.45
+      "price": 346.51,
+      "change": 0.48,
+      "vol": 1613419.86
     },
     {
       "sym": "SPY",
       "price": 738.34,
       "change": -0.12,
-      "vol": 5102719.42
+      "vol": 5104557.89
     },
     {
       "sym": "KAITO",
-      "price": 0.1062,
-      "change": -3.8,
-      "vol": 1185555.74
+      "price": 0.1064,
+      "change": -3.36,
+      "vol": 1167426.86
     },
     {
       "sym": "TSLA",
-      "price": 389.51,
-      "change": -0.67,
-      "vol": 2328307.71
+      "price": 389.65,
+      "change": -0.63,
+      "vol": 2331155.16
     },
     {
       "sym": "ENA",
-      "price": 0.12413,
-      "change": -2.92,
-      "vol": 3242662.89
+      "price": 0.12373,
+      "change": -3.35,
+      "vol": 3239605.89
     },
     {
       "sym": "FIL",
-      "price": 0.4238,
-      "change": -2.66,
-      "vol": 207069171.61
+      "price": 0.4244,
+      "change": -2.37,
+      "vol": 207960311.48
     },
     {
       "sym": "SKHY",
-      "price": 121.98,
+      "price": 122.0,
       "change": -1.45,
-      "vol": 11927484.95
+      "vol": 12051745.6
     },
     {
       "sym": "SPCX",
-      "price": 153.92,
-      "change": -0.65,
-      "vol": 16430883.04
+      "price": 154.11,
+      "change": -0.52,
+      "vol": 16469361.21
     },
     {
       "sym": "NG",
-      "price": 2.964,
-      "change": -3.8,
-      "vol": 2303155.45
+      "price": 2.966,
+      "change": -3.73,
+      "vol": 2318581.52
     },
     {
       "sym": "GRASS",
-      "price": 0.2985,
-      "change": -1.68,
-      "vol": 2304491.34
+      "price": 0.2971,
+      "change": -2.24,
+      "vol": 2301905.25
     },
     {
       "sym": "ETHFI",
-      "price": 0.3346,
-      "change": -2.02,
-      "vol": 1471096.0
+      "price": 0.3341,
+      "change": -2.25,
+      "vol": 1496824.13
     },
     {
       "sym": "SSV",
-      "price": 1.702,
-      "change": -3.46,
-      "vol": 9425505.8
+      "price": 1.701,
+      "change": -3.52,
+      "vol": 9411774.18
     },
     {
       "sym": "MET",
-      "price": 0.1573,
-      "change": -0.38,
-      "vol": 1002675.66
+      "price": 0.1572,
+      "change": -0.51,
+      "vol": 1002705.86
     },
     {
       "sym": "CASHCAT",
-      "price": 0.05112,
-      "change": 6.79,
-      "vol": 1061120.49
+      "price": 0.05161,
+      "change": 7.7,
+      "vol": 1100255.27
     },
     {
       "sym": "SNDK",
-      "price": 85.58,
-      "change": -2.4,
-      "vol": 75230454.67
+      "price": 85.68,
+      "change": -2.26,
+      "vol": 76032000.43
     },
     {
       "sym": "TAO",
-      "price": 178.33,
-      "change": -1.29,
-      "vol": 3482117945.8
+      "price": 178.26,
+      "change": -1.32,
+      "vol": 3483264217.08
     },
     {
       "sym": "HYPE",
-      "price": 68.643,
-      "change": -0.94,
-      "vol": 1055478998.98
+      "price": 68.716,
+      "change": -0.73,
+      "vol": 1065125280.25
     },
     {
       "sym": "BZ",
       "price": 88.25,
-      "change": -0.03,
-      "vol": 469909452.25
+      "change": -0.02,
+      "vol": 470575298.5
     },
     {
       "sym": "NEAR",
       "price": 2.161,
       "change": -2.92,
-      "vol": 5154803.15
+      "vol": 5255848.06
     },
     {
       "sym": "BMNR",
-      "price": 13.33,
-      "change": -3.05,
-      "vol": 1393132.96
+      "price": 13.34,
+      "change": -2.98,
+      "vol": 1408712.0
     },
     {
       "sym": "ZHIPU",
-      "price": 55.41,
-      "change": -4.92,
-      "vol": 10822996.48
+      "price": 55.49,
+      "change": -4.8,
+      "vol": 10854136.99
     },
     {
       "sym": "AXS",
       "price": 0.5166,
-      "change": -3.04,
-      "vol": 8981811.66
+      "change": -2.95,
+      "vol": 9003401.92
     },
     {
       "sym": "SPX",
-      "price": 0.274,
-      "change": 3.91,
-      "vol": 1068606.58
+      "price": 0.2726,
+      "change": 3.26,
+      "vol": 1061979.0
     },
     {
       "sym": "XPD",
-      "price": 939.6,
-      "change": -0.53,
-      "vol": 336752640.0
+      "price": 941.7,
+      "change": -0.31,
+      "vol": 349656035.1
     },
     {
       "sym": "WIF",
-      "price": 0.1093,
-      "change": -1.44,
-      "vol": 1534608.51
+      "price": 0.1091,
+      "change": -1.71,
+      "vol": 1536457.59
     },
     {
       "sym": "SOXL",
-      "price": 36.42,
-      "change": -4.18,
-      "vol": 215943149.88
+      "price": 36.63,
+      "change": -3.66,
+      "vol": 220490108.08
     },
     {
       "sym": "DASH",
-      "price": 28.83,
-      "change": -3.03,
-      "vol": 320386780.95
+      "price": 28.85,
+      "change": -3.09,
+      "vol": 322596257.1
     },
     {
       "sym": "STRK",
-      "price": 0.05771,
-      "change": -5.99,
-      "vol": 236220692.9
+      "price": 0.05726,
+      "change": -7.05,
+      "vol": 234084516.27
     },
     {
       "sym": "INJ",
-      "price": 4.963,
+      "price": 4.962,
       "change": -3.35,
-      "vol": 53981583.22
+      "vol": 54236992.14
     },
     {
       "sym": "OKB",
-      "price": 83.1,
-      "change": -0.13,
-      "vol": 1327456352.4
+      "price": 83.3,
+      "change": -0.53,
+      "vol": 1322594333.9
     },
     {
       "sym": "XIAOMI",
-      "price": 3.078,
-      "change": -3.84,
-      "vol": 1275504.73
+      "price": 3.08,
+      "change": -3.78,
+      "vol": 1278692.8
     },
     {
       "sym": "AVAX",
-      "price": 5.607,
-      "change": -1.7,
-      "vol": 10311714.27
+      "price": 5.605,
+      "change": -1.72,
+      "vol": 10337216.86
     },
     {
       "sym": "MUU",
-      "price": 12.975,
+      "price": 12.979,
       "change": -2.6,
-      "vol": 1136960.58
+      "vol": 1153897.61
     },
     {
       "sym": "GIGGLE",
       "price": 18.23,
       "change": -2.67,
-      "vol": 23191586.18
+      "vol": 23333871.33
     },
     {
       "sym": "AUCTION",
-      "price": 1.963,
-      "change": -1.6,
-      "vol": 7981247.85
+      "price": 1.961,
+      "change": -1.8,
+      "vol": 7987700.12
     },
     {
       "sym": "GMX",
-      "price": 6.649,
-      "change": -0.76,
-      "vol": 5321992.58
+      "price": 6.644,
+      "change": -0.94,
+      "vol": 5311718.54
     },
     {
       "sym": "ZRO",
-      "price": 0.5615,
-      "change": -7.88,
-      "vol": 8122036.3
+      "price": 0.5625,
+      "change": -7.67,
+      "vol": 8147940.19
     },
     {
       "sym": "ARB",
-      "price": 0.09852,
-      "change": -4.9,
-      "vol": 1325183.18
+      "price": 0.09835,
+      "change": -4.98,
+      "vol": 1319940.81
     },
     {
       "sym": "MINA",
-      "price": 0.0348,
-      "change": -2.22,
-      "vol": 1123118.15
+      "price": 0.03476,
+      "change": -2.33,
+      "vol": 1118224.96
     },
     {
       "sym": "IMX",
-      "price": 0.06878,
-      "change": -1.05,
-      "vol": 1387550.8
+      "price": 0.06872,
+      "change": -1.02,
+      "vol": 1382781.78
     },
     {
       "sym": "AAOI",
-      "price": 31.38,
-      "change": -2.24,
-      "vol": 1167698.75
+      "price": 31.4,
+      "change": -2.15,
+      "vol": 1170778.52
     },
     {
       "sym": "PIPPIN",
-      "price": 0.010749,
-      "change": 10.31,
-      "vol": 5046950.91
+      "price": 0.010873,
+      "change": 11.67,
+      "vol": 5120783.46
     },
     {
       "sym": "USAR",
-      "price": 6.856,
-      "change": 5.69,
-      "vol": 5349199.98
+      "price": 6.791,
+      "change": 4.69,
+      "vol": 5543109.61
     },
     {
       "sym": "INIT",
-      "price": 0.24639,
-      "change": 2.83,
-      "vol": 14201452.94
+      "price": 0.24568,
+      "change": 2.05,
+      "vol": 14136915.37
     },
     {
       "sym": "AAVE",
-      "price": 93.78,
-      "change": -0.56,
-      "vol": 127864284.73
+      "price": 93.88,
+      "change": -0.45,
+      "vol": 127813198.25
     },
     {
       "sym": "EGLD",
-      "price": 2.505,
-      "change": 3.04,
-      "vol": 10020308.12
+      "price": 2.514,
+      "change": 3.58,
+      "vol": 10245369.56
     },
     {
       "sym": "XAG",
-      "price": 42.02,
-      "change": -1.8,
-      "vol": 3950285745.12
+      "price": 42.13,
+      "change": -1.57,
+      "vol": 4053287402.89
     },
     {
       "sym": "GIGADEV",
-      "price": 28.176,
-      "change": -2.78,
-      "vol": 1851766.17
+      "price": 28.192,
+      "change": -2.73,
+      "vol": 1853821.34
     },
     {
       "sym": "BEAT",
-      "price": 0.04881,
-      "change": 3.28,
-      "vol": 1861614.74
+      "price": 0.0496,
+      "change": 4.05,
+      "vol": 1828253.14
     },
     {
       "sym": "EDEN",
-      "price": 0.04811,
-      "change": -5.74,
-      "vol": 3748370.13
+      "price": 0.04842,
+      "change": -4.85,
+      "vol": 3779127.5
     },
     {
       "sym": "ICP",
       "price": 1.388,
-      "change": -1.77,
-      "vol": 431108654.04
+      "change": -1.7,
+      "vol": 430406556.45
     },
     {
       "sym": "KORU",
-      "price": 6.198,
-      "change": -3.95,
-      "vol": 30565971.58
+      "price": 6.222,
+      "change": -3.64,
+      "vol": 31419706.02
     },
     {
       "sym": "LDO",
-      "price": 0.2152,
-      "change": -0.51,
-      "vol": 1076320.86
+      "price": 0.215,
+      "change": -0.6,
+      "vol": 1075796.15
     },
     {
       "sym": "ZEC",
-      "price": 788.27,
-      "change": -2.24,
-      "vol": 101885192627.61
+      "price": 787.39,
+      "change": -2.4,
+      "vol": 101771141737.5
     },
     {
       "sym": "YFI",
-      "price": 1418.0,
-      "change": -1.94,
-      "vol": 1463600044.0
+      "price": 1422.0,
+      "change": -1.52,
+      "vol": 1479236922.0
     },
     {
       "sym": "FARTCOIN",
-      "price": 0.06457,
-      "change": -1.1,
-      "vol": 1686391.03
+      "price": 0.06448,
+      "change": -1.2,
+      "vol": 1687322.05
     },
     {
       "sym": "API3",
-      "price": 0.1428,
-      "change": -5.62,
-      "vol": 1122778.14
+      "price": 0.1426,
+      "change": -4.87,
+      "vol": 1099613.41
     },
     {
       "sym": "DOT",
-      "price": 0.5249,
-      "change": -2.0,
-      "vol": 6059204.15
+      "price": 0.5248,
+      "change": -2.13,
+      "vol": 6170079.37
     },
     {
       "sym": "COAI",
-      "price": 0.1542,
-      "change": -6.43,
-      "vol": 8083733.61
+      "price": 0.1537,
+      "change": -6.96,
+      "vol": 8063163.94
     },
     {
       "sym": "SAMSUNG",
-      "price": 133.26,
-      "change": -1.09,
-      "vol": 13178731.71
+      "price": 133.34,
+      "change": -1.05,
+      "vol": 13661484.37
     },
     {
       "sym": "TRB",
-      "price": 11.81,
-      "change": -2.8,
-      "vol": 22160390.29
+      "price": 11.82,
+      "change": -2.64,
+      "vol": 22412906.7
     },
     {
       "sym": "BARD",
-      "price": 0.08183,
-      "change": -1.21,
-      "vol": 2525285.67
+      "price": 0.08235,
+      "change": -2.13,
+      "vol": 2450415.41
     },
     {
       "sym": "ZEN",
-      "price": 3.199,
-      "change": -2.26,
-      "vol": 11532791.68
+      "price": 3.198,
+      "change": -2.2,
+      "vol": 11530337.83
     },
     {
       "sym": "CXMT",
-      "price": 5.493,
-      "change": -0.05,
-      "vol": 2188674.86
+      "price": 5.491,
+      "change": -0.09,
+      "vol": 2194505.6
     },
     {
       "sym": "CRCL",
-      "price": 46.58,
-      "change": -2.78,
-      "vol": 6327566.94
+      "price": 46.57,
+      "change": -2.63,
+      "vol": 6327423.99
     },
     {
       "sym": "CRV",
       "price": 0.1296,
-      "change": -6.09,
-      "vol": 3167096.89
+      "change": -5.95,
+      "vol": 3173108.13
     },
     {
       "sym": "BIGTIME",
-      "price": 0.004427,
-      "change": -18.15,
-      "vol": 1657761.03
+      "price": 0.00443,
+      "change": -17.9,
+      "vol": 1625196.91
     },
     {
       "sym": "INTC",
-      "price": 55.75,
-      "change": -1.48,
-      "vol": 2808456.43
+      "price": 55.82,
+      "change": -1.31,
+      "vol": 2833512.51
     },
     {
       "sym": "BTC",
-      "price": 48310.2,
-      "change": -1.81,
-      "vol": 568878934542.1
+      "price": 48339.0,
+      "change": -1.69,
+      "vol": 568827561693.33
     },
     {
       "sym": "NMR",
-      "price": 7.89,
-      "change": -3.56,
-      "vol": 8307381.0
+      "price": 7.877,
+      "change": -3.95,
+      "vol": 8280625.36
     },
     {
       "sym": "LINK",
-      "price": 7.59,
-      "change": -2.28,
-      "vol": 16726731.95
+      "price": 7.592,
+      "change": -2.24,
+      "vol": 16799209.39
     },
     {
       "sym": "COMP",
       "price": 9.647,
-      "change": -2.75,
-      "vol": 5542056.79
+      "change": -2.67,
+      "vol": 5564929.83
     },
     {
       "sym": "HOME",
-      "price": 0.009599,
-      "change": 27.54,
-      "vol": 1085266.81
+      "price": 0.009633,
+      "change": 27.79,
+      "vol": 1114228.79
     },
     {
       "sym": "JTO",
-      "price": 0.1616,
-      "change": -2.59,
-      "vol": 1969144.32
+      "price": 0.1615,
+      "change": -2.77,
+      "vol": 1963812.38
     },
     {
       "sym": "TIA",
-      "price": 0.2326,
-      "change": -3.08,
-      "vol": 2496773.52
+      "price": 0.2325,
+      "change": -3.0,
+      "vol": 2501794.86
     },
     {
       "sym": "MU",
-      "price": 746.8,
-      "change": -1.31,
-      "vol": 27856379.33
+      "price": 746.72,
+      "change": -1.32,
+      "vol": 28457827.76
     },
     {
       "sym": "ENS",
       "price": 2.822,
       "change": -2.69,
-      "vol": 10673509.5
+      "vol": 10672990.25
     },
     {
       "sym": "NVDA",
-      "price": 139.7,
-      "change": -1.04,
-      "vol": 82124794.98
+      "price": 139.79,
+      "change": -0.97,
+      "vol": 82511065.67
     },
     {
       "sym": "PIEVERSE",
-      "price": 4.5322,
-      "change": 0.43,
-      "vol": 7543560.46
+      "price": 4.5423,
+      "change": 1.24,
+      "vol": 7516761.56
     },
     {
       "sym": "OP",
-      "price": 0.06087,
-      "change": -3.64,
-      "vol": 4187726.1
+      "price": 0.06074,
+      "change": -3.76,
+      "vol": 4208808.71
     },
     {
       "sym": "AMD",
-      "price": 470.84,
-      "change": -1.45,
-      "vol": 1895234.58
+      "price": 472.16,
+      "change": -1.15,
+      "vol": 1903541.37
     },
     {
       "sym": "BIO",
       "price": 0.01266,
-      "change": -0.78,
-      "vol": 2891654.47
+      "change": -1.02,
+      "vol": 2890627.58
     },
     {
       "sym": "CORE",
-      "price": 0.008153,
-      "change": 20.84,
-      "vol": 13456442.92
+      "price": 0.008001,
+      "change": 18.1,
+      "vol": 13311831.75
     },
     {
       "sym": "TQQQ",
-      "price": 53.3,
-      "change": -1.31,
-      "vol": 4146105.73
+      "price": 53.39,
+      "change": -1.07,
+      "vol": 4221349.76
     },
     {
       "sym": "ETHW",
-      "price": 0.1264,
-      "change": -4.24,
-      "vol": 5793881.49
+      "price": 0.1267,
+      "change": -3.5,
+      "vol": 5833486.3
     },
     {
       "sym": "ANTHROPIC",
-      "price": 156.67,
-      "change": -0.32,
-      "vol": 87840946.45
+      "price": 156.33,
+      "change": -0.49,
+      "vol": 90444730.57
     },
     {
       "sym": "ATOM",
-      "price": 0.9089,
-      "change": -2.5,
-      "vol": 1693225.26
+      "price": 0.9078,
+      "change": -2.52,
+      "vol": 1692000.31
     },
     {
       "sym": "MSTU",
-      "price": 5.181,
-      "change": -7.23,
-      "vol": 1205473.11
+      "price": 5.176,
+      "change": -7.12,
+      "vol": 1204532.84
     },
     {
       "sym": "COIN",
-      "price": 97.85,
-      "change": -1.1,
-      "vol": 2071320.11
+      "price": 97.79,
+      "change": -1.09,
+      "vol": 2069993.29
     },
     {
       "sym": "XAU",
-      "price": 3610.9,
-      "change": -0.98,
-      "vol": 105203744823.2
+      "price": 3617.0,
+      "change": -0.81,
+      "vol": 109411182784.0
     },
     {
       "sym": "CRML",
-      "price": 3.4267,
-      "change": 9.56,
-      "vol": 1423725.32
+      "price": 3.4285,
+      "change": 9.75,
+      "vol": 1481098.29
     },
     {
       "sym": "VVV",
-      "price": 32.771,
-      "change": 0.7,
-      "vol": 168658081.62
+      "price": 32.62,
+      "change": 0.19,
+      "vol": 170155086.22
     },
     {
       "sym": "GPRO",
-      "price": 0.7858,
-      "change": 9.53,
-      "vol": 1286661.06
+      "price": 0.7876,
+      "change": 9.57,
+      "vol": 1338695.53
     },
     {
       "sym": "AR",
-      "price": 2.023,
-      "change": 0.25,
-      "vol": 22097730.7
+      "price": 2.028,
+      "change": 0.35,
+      "vol": 22132863.95
     },
     {
       "sym": "MINIMAX",
-      "price": 32.3,
-      "change": -0.12,
-      "vol": 20972751.76
+      "price": 32.28,
+      "change": -0.28,
+      "vol": 21014583.43
     },
     {
       "sym": "UNITREE",
-      "price": 104.78,
-      "change": 1.11,
-      "vol": 14634553.45
+      "price": 104.77,
+      "change": 1.06,
+      "vol": 14683815.14
     },
     {
       "sym": "CL",
-      "price": 81.03,
-      "change": -0.01,
-      "vol": 197016260.97
+      "price": 81.07,
+      "change": 0.05,
+      "vol": 199147644.3
     },
     {
       "sym": "BERA",
-      "price": 0.06554,
-      "change": -3.6,
-      "vol": 15478379.41
+      "price": 0.0656,
+      "change": -3.63,
+      "vol": 15510167.68
     },
     {
       "sym": "PENDLE",
-      "price": 0.9324,
-      "change": -2.59,
-      "vol": 1239870.09
+      "price": 0.9316,
+      "change": -2.61,
+      "vol": 1253343.9
     },
     {
       "sym": "EIGEN",
-      "price": 0.06755,
-      "change": -2.61,
-      "vol": 1227766.37
+      "price": 0.06735,
+      "change": -2.87,
+      "vol": 1226542.44
     },
     {
       "sym": "GOOGL",
-      "price": 290.53,
-      "change": -0.04,
-      "vol": 2557073.65
+      "price": 290.61,
+      "change": -0.02,
+      "vol": 2581398.54
     },
     {
       "sym": "XRP",
-      "price": 0.7783,
-      "change": -2.98,
-      "vol": 1367648.05
+      "price": 0.779,
+      "change": -2.81,
+      "vol": 1367900.79
     }
   ],
   "btc_fg": {
-    "value": 41,
+    "value": 42,
     "label": "Neutral",
-    "btc_24h": -1.81,
+    "btc_24h": -1.69,
     "btc_rsi": 23.5
   },
   "altcoin_season": {
-    "value": 44,
+    "value": 39,
     "label": "Bitcoin Leading",
-    "outperform": 16,
+    "outperform": 14,
     "total": 36,
-    "btc_24h": -1.81,
+    "btc_24h": -1.69,
     "timeframe": "24h"
   },
-  "last_scan": "2026-12-28T04:38:46.784343+00:00",
-  "generated": "2026-12-28T04:38:46.784343+00:00",
+  "last_scan": "2026-12-28T04:53:33.969691+00:00",
+  "generated": "2026-12-28T04:53:33.969691+00:00",
   "specialist_wr": {
     "trend": {
       "trades": 5201,
@@ -117564,13 +117622,13 @@
     "wr_trend": 41.7,
     "wr_smc": 41.7,
     "wr_osc": 41.7,
-    "generated": "2026-12-28T04:38:49.238432+00:00"
+    "generated": "2026-12-28T04:53:35.947923+00:00"
   },
   "backtest": {
     "available": true,
     "source": "mtf",
     "source_file": "backtest_mtf.csv",
-    "generated": "2026-12-28T04:37:45.536227+00:00",
+    "generated": "2026-12-28T04:52:29.459556+00:00",
     "date_from": "2024-04-18",
     "date_to": "2026-02-28",
     "total_rows": 2161,
@@ -126213,7 +126271,7 @@
     "label": "backtest_3y",
     "source": "mtf",
     "source_file": "backtest_mtf.csv",
-    "generated": "2026-12-28T04:37:45.536227+00:00",
+    "generated": "2026-12-28T04:52:29.459556+00:00",
     "date_from": "2024-04-18",
     "date_to": "2026-02-28",
     "period": "2023-01-01 → 2026-12-28",
@@ -134856,10 +134914,10 @@
     "available": true,
     "label": "live_perf",
     "source": "signal_log",
-    "generated": "2026-12-28T04:38:49.606658+00:00",
+    "generated": "2026-12-28T04:53:36.295680+00:00",
     "date_from": "2026-12-21",
     "date_to": "2026-12-27",
-    "period": "All Signals · since 2026-12-21 04:38 UTC (2026-12-21 → 2026-12-27)",
+    "period": "All Signals · since 2026-12-21 04:53 UTC (2026-12-21 → 2026-12-27)",
     "total_rows": 402,
     "n_traded": 159,
     "n_skipped": 243,
@@ -138451,7 +138509,7 @@
         "outcome": "PENDING",
         "exit_px": null,
         "exit_reason": "",
-        "tp1_hit": 0,
+        "tp1_hit": 1,
         "created_at": "2026-12-27T21:12:31.832977+00:00",
         "resolved_at": null
       },
