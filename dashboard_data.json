@@ -118195,7 +118195,7 @@
       "status": "SL_REJECT",
       "side": "LONG",
       "score_long": 17,
-      "score_short": 9,
+      "score_short": 11,
       "best_score": 17,
       "score_pct": 37.8,
       "price": 73.49,
@@ -118567,6 +118567,88 @@
       "in_kz": false,
       "score_trend": 9,
       "score_smc": 0,
+      "score_osc": 4,
+      "score_liq": 5,
+      "score_fund": 1,
+      "in_discount": true,
+      "trail_bull": false,
+      "bull_sweep": false,
+      "bear_sweep": false,
+      "funding_rate": 0.0038,
+      "regime": "RANGING",
+      "ts": "2027-01-01T18:19:25.353118+00:00",
+      "reject_reason": "SL กว้างเกิน ATR — 4.2× > 3× ATR",
+      "claude_reason": "SL กว้างเกิน ATR — 4.2× > 3× ATR"
+    },
+    {
+      "symbol": "ONDO/USDT",
+      "market_type": "FUTURES",
+      "status": "REJECTED",
+      "side": "LONG",
+      "score_long": 15,
+      "score_short": 11,
+      "best_score": 15,
+      "score_pct": 33.3,
+      "price": 0.1397,
+      "rsi": 62.3,
+      "htf_bull": true,
+      "in_kz": false,
+      "score_trend": 7,
+      "score_smc": 2,
+      "score_osc": 2,
+      "score_liq": 5,
+      "score_fund": 2,
+      "in_discount": true,
+      "trail_bull": true,
+      "bull_sweep": false,
+      "bear_sweep": true,
+      "funding_rate": -0.0004,
+      "regime": "RANGING",
+      "ts": "2027-01-01T18:19:26.128766+00:00",
+      "claude_reason": "score15 overextension outside TRENDING (WR 36% in backtest)"
+    },
+    {
+      "symbol": "SOL/USDT",
+      "market_type": "FUTURES",
+      "status": "REJECTED",
+      "side": "LONG",
+      "score_long": 14,
+      "score_short": 12,
+      "best_score": 14,
+      "score_pct": 31.1,
+      "price": 60.73,
+      "rsi": 57.8,
+      "htf_bull": true,
+      "in_kz": false,
+      "score_trend": 9,
+      "score_smc": 0,
+      "score_osc": 2,
+      "score_liq": 5,
+      "score_fund": 2,
+      "in_discount": false,
+      "trail_bull": true,
+      "bull_sweep": false,
+      "bear_sweep": true,
+      "funding_rate": 0.0002,
+      "regime": "RANGING",
+      "ts": "2027-01-01T18:19:02.694714+00:00",
+      "claude_reason": "RANGING regime — skip Claude (low WR regime)"
+    },
+    {
+      "symbol": "PEPE/USDT",
+      "market_type": "FUTURES",
+      "status": "SL_REJECT",
+      "side": "SHORT",
+      "score_long": 8,
+      "score_short": 14,
+      "best_score": 14,
+      "score_pct": 31.1,
+      "price": 3.6767e-06,
+      "rsi": 46.3,
+      "htf_bull": false,
+      "in_kz": false,
+      "score_trend": 9,
+      "score_smc": 2,
       "score_osc": 2,
       "score_liq": 5,
       "score_fund": 2,
@@ -137522,7 +137604,7 @@
     "period": "All Signals · since 2026-12-25 18:08 UTC (2026-12-25 → 2027-01-01)",
     "total_rows": 386,
     "n_traded": 156,
-    "n_skipped": 230,
+    "n_skipped": 231,
     "skip_breakdown": {
       "CORR_LIMIT": {
         "n": 18,
@@ -137530,9 +137612,9 @@
         "avg_pnl": -8.42
       },
       "DAILY_CAP": {
-        "n": 37,
-        "wr": 40.5,
-        "avg_pnl": 1.58
+        "n": 38,
+        "wr": 39.5,
+        "avg_pnl": 1.01
       },
       "MAX_OPEN": {
         "n": 16,
@@ -137751,17 +137833,17 @@
       }
     },
     "summary": {
-      "n": 386,
+      "n": 387,
       "n_win": 123,
-      "n_lose": 263,
-      "wr": 31.9,
+      "n_lose": 264,
+      "wr": 31.8,
       "tp1r": 31.3,
-      "total_pnl": -1152.95,
-      "avg_pnl": -2.99,
-      "dd": -33.3,
-      "sharpe": -3.24,
+      "total_pnl": -1173.14,
+      "avg_pnl": -3.03,
+      "dd": -33.8,
+      "sharpe": -3.28,
       "kz_wr": null,
-      "profit_factor": 0.61
+      "profit_factor": 0.6
     },
     "summary_traded": {
       "n": 156,
@@ -137777,32 +137859,19 @@
       "profit_factor": 0.8
     },
     "summary_skipped": {
-      "n": 230,
+      "n": 231,
       "n_win": 59,
-      "n_lose": 171,
-      "wr": 25.7,
-      "tp1r": 25.2,
-      "total_pnl": -932.66,
-      "avg_pnl": -4.06,
-      "dd": -41.8,
-      "sharpe": -4.77,
+      "n_lose": 172,
+      "wr": 25.5,
+      "tp1r": 25.1,
+      "total_pnl": -952.85,
+      "avg_pnl": -4.12,
+      "dd": -42.5,
+      "sharpe": -4.84,
       "kz_wr": null,
       "profit_factor": 0.48
     },
     "trades": [
-      {
-        "sym": "POL/USDT",
-        "side": "LONG",
-        "score": 22,
-        "ep": 0.05617,
-        "entry_ts": "2026-12-30T20:24:22.135068+00:00",
-        "exit_type": "TP2",
-        "tp1_hit": 1,
-        "outcome": "WIN",
-        "pnl": 15.28,
-        "in_kz": false,
-        "regime": "TRENDING"
-      },
       {
         "sym": "DOT/USDT",
         "side": "LONG",
@@ -139078,6 +139147,19 @@
         "regime": "TRENDING"
       },
       {
+        "sym": "WLD/USDT",
+        "side": "LONG",
+        "score": 10,
+        "ep": 0.2352,
+        "entry_ts": "2027-01-01T11:38:44.025693+00:00",
+        "exit_type": "SL",
+        "tp1_hit": 0,
+        "outcome": "LOSS",
+        "pnl": -20.19,
+        "in_kz": false,
+        "regime": "TRENDING"
+      },
+      {
         "sym": "ALGO/USDT",
         "side": "SHORT",
         "score": 16,
@@ -139247,20 +139329,6 @@
         "sym": "AAVE/USDT"
       },
       {
-        "n": 13,
-        "n_win": 5,
-        "n_lose": 8,
-        "wr": 38.5,
-        "tp1r": 38.5,
-        "total_pnl": -16.74,
-        "avg_pnl": -1.29,
-        "dd": -84.3,
-        "sharpe": -0.86,
-        "kz_wr": null,
-        "profit_factor": 0.89,
-        "sym": "WLD/USDT"
-      },
-      {
         "n": 12,
         "n_win": 3,
         "n_lose": 9,
@@ -139371,6 +139439,20 @@
         "kz_wr": null,
         "profit_factor": 0.6,
         "sym": "ADA/USDT"
+      },
+      {
+        "n": 14,
+        "n_win": 5,
+        "n_lose": 9,
+        "wr": 35.7,
+        "tp1r": 35.7,
+        "total_pnl": -36.93,
+        "avg_pnl": -2.64,
+        "dd": -78.3,
+        "sharpe": -1.79,
+        "kz_wr": null,
+        "profit_factor": 0.78,
+        "sym": "WLD/USDT"
       },
       {
         "n": 7,
@@ -139614,10 +139696,10 @@
     "by_exit": [
       {
         "exit_type": "SL",
-        "n": 262,
+        "n": 263,
         "wins": 0,
         "wr": 0.0,
-        "avg_pnl": -10.88
+        "avg_pnl": -10.91
       },
       {
         "exit_type": "SL_BE",
@@ -139656,9 +139738,9 @@
       },
       {
         "band": "9-11",
-        "n": 52,
-        "wr": 50.0,
-        "avg_pnl": 1.45
+        "n": 53,
+        "wr": 49.1,
+        "avg_pnl": 1.04
       },
       {
         "band": "12-14",
@@ -139688,9 +139770,9 @@
     "by_regime": [
       {
         "regime": "TRENDING",
-        "n": 386,
-        "wr": 31.9,
-        "avg_pnl": -2.99
+        "n": 387,
+        "wr": 31.8,
+        "avg_pnl": -3.03
       },
       {
         "regime": "RANGING",
@@ -140080,12 +140162,12 @@
       },
       {
         "year": 2027,
-        "n": 26,
-        "wr": 15.4,
-        "total_pnl": -136.45,
-        "avg_pnl": -5.25,
-        "sharpe": -2.48,
-        "dd": -76.3,
+        "n": 27,
+        "wr": 14.8,
+        "total_pnl": -156.64,
+        "avg_pnl": -5.8,
+        "sharpe": -2.75,
+        "dd": -80.9,
         "equity": [
           0,
           15.82,
@@ -140113,20 +140195,21 @@
           -136.22,
           -141.11,
           -147.74,
-          -136.45
+          -167.93,
+          -156.64
         ]
       }
     ],
     "by_tf": [
       {
         "tf": "30M",
-        "n": 386,
-        "wr": 31.9,
-        "total_pnl": -1152.95,
-        "avg_pnl": -2.99,
-        "sharpe": -3.24,
-        "dd": -33.3,
-        "profit_factor": 0.61,
+        "n": 387,
+        "wr": 31.8,
+        "total_pnl": -1173.14,
+        "avg_pnl": -3.03,
+        "sharpe": -3.28,
+        "dd": -33.8,
+        "profit_factor": 0.6,
         "equity": [
           0,
           7.1,
@@ -140514,7 +140597,8 @@
           -1152.72,
           -1157.61,
           -1164.24,
-          -1152.95
+          -1184.43,
+          -1173.14
         ]
       }
     ],
@@ -140905,7 +140989,8 @@
       -1152.72,
       -1157.61,
       -1164.24,
-      -1152.95
+      -1184.43,
+      -1173.14
     ]
   },
   "shadow_stats": {
